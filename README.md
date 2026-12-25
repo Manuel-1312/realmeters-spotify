@@ -10,7 +10,7 @@ A full-screen, mastering-style audio-metering visualizer for Spotify. It shows t
 output signal** (not Spotify's precomputed analysis) in a compact layout: spectrogram,
 spectrum, waveform, oscilloscope, stereometer and LUFS / true-peak.
 
-The numbers are real: a −20 dBFS tone reads −20.00 LUFS / −19.99 dBTP.
+The numbers are real: a −20 dBFS, 997 Hz tone reads −20.0 LUFS and −20.0 dBTP.
 
 ![RealMeters running in Spotify](demo.gif)
 

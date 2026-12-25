@@ -11,8 +11,8 @@ export default function App() {
 
 	useEffect(() => {
 		const onSong = () => setSongToken(t => t + 1);
-		Spicetify.Player.addEventListener("songchange", onSong as PlayerEventListener);
-		return () => Spicetify.Player.removeEventListener("songchange", onSong as PlayerEventListener);
+		Spicetify.Player.addEventListener("songchange", onSong);
+		return () => Spicetify.Player.removeEventListener("songchange", onSong);
 	}, []);
 
 	return (

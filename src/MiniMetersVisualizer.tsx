@@ -144,7 +144,7 @@ class MeterLink {
 	lastAt = 0;
 	private timer: number | null = null;
 	private closed = false;
-	constructor(private win: Window) {
+	constructor(private win: Window & typeof globalThis) {
 		this.connect();
 	}
 	private connect() {
@@ -834,7 +834,7 @@ export default function MiniMetersVisualizer(props: RendererProps) {
 			stateRef.current = S;
 			return S;
 		}
-		const win = ctx.canvas.ownerDocument.defaultView as Window;
+		const win = ctx.canvas.ownerDocument.defaultView as Window & typeof globalThis;
 		S.link = new MeterLink(win);
 		S.canvas = ctx.canvas;
 		S.onMove = (e: MouseEvent) => {
@@ -920,7 +920,6 @@ export default function MiniMetersVisualizer(props: RendererProps) {
 
 	return (
 		<AnimatedCanvas
-			contextType="2d"
 			onInit={onInit}
 			onResize={onResize}
 			onRender={onRender}
