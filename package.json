@@ -14,5 +14,10 @@
 		"@types/react-dom": "^18.3.5",
 		"spicetify-creator": "^1.0.17",
 		"typescript": "^5.9.3"
+	},
+	"overrides": {
+		"stylus": {
+			"glob": "^14.0.8"
+		}
 	}
 }
